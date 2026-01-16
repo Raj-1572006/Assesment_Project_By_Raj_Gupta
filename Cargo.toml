@@ -1,0 +1,16 @@
+[package]
+name = "Assesment_project"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum="0.7"
+tokio={ version = "1", features = ["full"] }
+serde_json="1.0"
+sqlx={ version = "0.6", features = ["runtime-tokio-rustls", "postgres", "macros"] }
+dotenv="0.15"
+chrono="0.4"    
+redis = { version = "0.24", features = ["tokio-comp"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+serde = { version = "1", features = ["derive"] }
+
